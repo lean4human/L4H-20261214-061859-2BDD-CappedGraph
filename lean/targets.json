@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-061859-2BDD-CappedGraph",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6f62b60dd29d66aa0dcbc945eaee6f396e053ec1c3a1d9b2c26aaf11ec4eb1d3",
+      "source": {
+        "revision": "19d43942c8fbc43696a8e66dd8870b6b90778a11",
+        "path": "README.md",
+        "sha256": "05fbf223341391df66ee4aee111b5d821a17793e130c17e21a339e97b56f34fd",
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 9, Section 4.2, capped graph of an essential cut component",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let a three-edge-connected cubic graph have an essential three-edge cut. Cap either side by replacing the opposite side with one cap vertex and retaining the cut edges. The capped graph is simple, cubic and three-edge-connected.",
+          "title": "Connectivity of capped components of cubic graphs",
+          "value": "This closure result is used before the protected-pair reduction and fixes the graph construction and connectivity claim independently."
+        },
+        "zh": {
+          "statement": "设三边连通三正则图有一个本质三边割。对任一割侧，将对侧换为一个帽顶点并保留割边。所得帽图是简单三正则三边连通图。",
+          "title": "三正则图割侧加帽后的连通性",
+          "value": "该封闭性结果用于选择保护边缩减对之前，独立固定构造及其连通性。"
+        }
+      }
+    }
+  }
 }
