@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6f62b60dd29d66aa0dcbc945eaee6f396e053ec1c3a1d9b2c26aaf11ec4eb1d3",
-      "source": {
-        "revision": "19d43942c8fbc43696a8e66dd8870b6b90778a11",
-        "path": "README.md",
-        "sha256": "05fbf223341391df66ee4aee111b5d821a17793e130c17e21a339e97b56f34fd",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 9, Section 4.2, capped graph of an essential cut component",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one."
-      },
       "reading": {
         "en": {
           "statement": "Let a three-edge-connected cubic graph have an essential three-edge cut. Cap either side by replacing the opposite side with one cap vertex and retaining the cut edges. The capped graph is simple, cubic and three-edge-connected.",
@@ -36,7 +23,44 @@
           "title": "三正则图割侧加帽后的连通性",
           "value": "该封闭性结果用于选择保护边缩减对之前，独立固定构造及其连通性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "In the triangular prism, the triangle side of the three-edge cut caps to the complete graph on four vertices.",
+        "correspondence": {
+          "conclusion": "Let a three-edge-connected cubic graph have an essential three-edge cut. Cap either side by replacing the opposite side with one cap vertex and retaining the cut edges. The capped graph is simple, cubic and three-edge-connected.",
+          "correspondence": "This closure result is used before the protected-pair reduction and fixes the graph construction and connectivity claim independently.",
+          "definitions": "Graphs are finite, undirected and simple before capping. An essential cut has at least two vertices on each side. The cap replaces the outside end of each cut edge and keeps each edge identity.",
+          "hypotheses": "Graphs are finite, undirected and simple before capping. An essential cut has at least two vertices on each side. The cap replaces the outside end of each cut edge and keeps each edge identity.",
+          "reviewer": "site-review-ZQ8iuRXIdGY3A29A-dS0WQQQmzXnGYuhHHEpi_duOAU",
+          "scope": "Page 9, Section 4.2, capped graph of an essential cut component",
+          "source_statement": "Every cut of the capped graph corresponds to a cut of"
+        },
+        "dependencies": "Mathlib finite edge sets, graph walks, and deletion connectivity.",
+        "domains": "All finite simple cubic graphs in the indicated connectivity class.",
+        "evidence": {
+          "audit_sha256": "95500dc2e9a29e5eb936cc481d1b3c92260f93e3ed65c4f6754fe27a41d092bb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5a0bc704309c0ff039652f8d40f7b12ee31ae12ee9fd3480caf06ccef2805ca2"
+        },
+        "nonvacuity": "In the triangular prism, the triangle side of the three-edge cut caps to the complete graph on four vertices.",
+        "preparer": "site-publication-19d43942c8fbc43696a8e66dd8870b6b90778a11",
+        "reviewer": "site-review-ZQ8iuRXIdGY3A29A-dS0WQQQmzXnGYuhHHEpi_duOAU",
+        "source_sha256": "05fbf223341391df66ee4aee111b5d821a17793e130c17e21a339e97b56f34fd",
+        "target_digest": "6f62b60dd29d66aa0dcbc945eaee6f396e053ec1c3a1d9b2c26aaf11ec4eb1d3"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 9, Section 4.2, capped graph of an essential cut component",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one.",
+        "revision": "19d43942c8fbc43696a8e66dd8870b6b90778a11",
+        "sha256": "05fbf223341391df66ee4aee111b5d821a17793e130c17e21a339e97b56f34fd"
+      },
+      "state": "ready",
+      "target_digest": "6f62b60dd29d66aa0dcbc945eaee6f396e053ec1c3a1d9b2c26aaf11ec4eb1d3"
     }
   }
 }
