@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An essential three-edge cut cannot have a side of size two in a simple cubic graph. A side of size three can be a triangle.",
+      "clause": "source-claim",
+      "conclusion": "Injectivity on retained edges rules out parallel cap edges, the degree equation gives cubicity and the capped graph is three-edge-connected.",
+      "definitions": "The map sends every opposite-side vertex to one cap vertex, keeping original side vertices distinct. Only internal and crossing edges are retained.",
+      "dependencies": "A cut in the capped graph pulls back to the corresponding cut in the original graph by placing the whole contracted side with the cap.",
+      "hypotheses": "The cut consists of exactly three edges, with at least two vertices on both sides. Three-edge connectivity implies each side is connected.",
+      "nonvacuity": "Either triangle of the triangular prism is an eligible cut side. Its capped graph is the complete graph on four vertices.",
+      "quantifiers": "The target ranges over every simple cubic three-edge-connected graph and every side of a three-edge cut when both sides have at least two vertices.",
+      "scope_and_credit": "The paragraph preceding Lemma 4.5 in Chu and Fujita defines the capped graph and asserts the preserved edge connectivity and simplicity.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5a0bc704309c0ff039652f8d40f7b12ee31ae12ee9fd3480caf06ccef2805ca2",
+  "repository": "lean4human/L4H-20261214-061859-2BDD-CappedGraph",
+  "reviewer_operation": "site-review-ZQ8iuRXIdGY3A29A-dS0WQQQmzXnGYuhHHEpi_duOAU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target ranges over every simple cubic three-edge-connected graph and every side of a three-edge cut when both sides have at least two vertices. The map sends every opposite-side vertex to one cap vertex, keeping original side vertices distinct. Only internal and crossing edges are retained. The cut consists of exactly three edges, with at least two vertices on both sides. Three-edge connectivity implies each side is connected. Injectivity on retained edges rules out parallel cap edges, the degree equation gives cubicity and the capped graph is three-edge-connected. An essential three-edge cut cannot have a side of size two in a simple cubic graph. A side of size three can be a triangle. Either triangle of the triangular prism is an eligible cut side. Its capped graph is the complete graph on four vertices.",
+  "source_digest": "05fbf223341391df66ee4aee111b5d821a17793e130c17e21a339e97b56f34fd",
+  "target_id": "proposition"
+}
